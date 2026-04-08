@@ -66,12 +66,11 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
-        // 🎯 İHSAN HOCANIN İSTEDİĞİ YER: BİLDİRİMDEN (DEEP LINK) GELİŞ KONTROLÜ
         val gelenCoin = intent.getStringExtra("coinName")
         if (gelenCoin != null) {
             val detailIntent = Intent(this, DetailActivity::class.java)
             detailIntent.putExtra("coinName", gelenCoin)
-            detailIntent.putExtra("coinPrice", "Yükleniyor...") // Fiyat api'den gelene kadar ekranda bu yazsın
+            detailIntent.putExtra("coinPrice", "Yükleniyor...")
             startActivity(detailIntent)
         }
 
