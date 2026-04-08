@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "757226850582",
+    "project_id": "coinapp-2050b",
+    "storage_bucket": "coinapp-2050b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:757226850582:android:173438706af5877c21e837",
+        "android_client_info": {
+          "package_name": "com.zekerya.coinapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_-TNFKyf-qkQeMndU5O2lOjl07k_71bs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

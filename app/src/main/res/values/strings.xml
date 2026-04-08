@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">CoinApp</string>
+
+    <string-array name="gender_array">
+        <item>Cinsiyet Seçiniz</item>
+        <item>Kadın</item>
+        <item>Erkek</item>
+        <item>Belirtmek İstemiyorum</item>
+    </string-array>
+
+    <string-array name="age_array">
+        <item>Yaş Grubu Seçiniz</item>
+        <item>18-24</item>
+        <item>25-34</item>
+        <item>35-44</item>
+        <item>45+</item>
+    </string-array>
+
+    <string-array name="region_array">
+        <item>Bölge Seçiniz</item>
+        <item>Marmara</item>
+        <item>Ege</item>
+        <item>İç Anadolu</item>
+        <item>Akdeniz</item>
+        <item>Diğer</item>
+    </string-array>
+</resources>
